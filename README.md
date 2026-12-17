@@ -24,7 +24,7 @@ In this view, "static" configurations (permanent magnets on ferromagnetic surfac
 
 Static stability is **not the absence of process**, but the most efficient, lossless mode of perpetual energetic interaction — a kind of "zero-dissipation work" that classical mechanics overlooks by privileging observable displacement over configurational enforcement.
 
-Potential energy is **antijoules**: energy invested to prevent relaxation. Equilibrium demands continuous (invisible) effort to sustain itself.
+Potential energy is **constrained local energy**: energy invested to prevent relaxation. Equilibrium demands continuous (invisible) effort to sustain itself.
 
 There is **no free energy** — only pre-paid potential waiting behind barriers, extractable only at cost.
 
